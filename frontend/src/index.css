@@ -1,0 +1,68 @@
+/* ===== SIDEBAR NAVIGATION - EMERALD THEME ===== */
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 35px;
+}
+
+/* Default navigation button */
+.nav-item {
+  display: block;
+  width: 100%;
+  padding: 18px 20px;
+
+  background: transparent;
+  color: #d1fae5;
+
+  border: none;
+  border-radius: 12px;
+
+  text-align: left;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Hover effect */
+.nav-item:hover {
+  background: #066b50;
+  color: #ffffff;
+}
+
+/* Active navigation button */
+.nav-item.active {
+  background: #10b981;
+  color: #ffffff;
+  font-weight: 600;
+
+  box-shadow: 0 4px 10px rgba(16, 185, 129, 0.15);
+}
+
+/* Keyboard accessibility */
+.nav-item:focus-visible {
+  outline: 2px solid #a7f3d0;
+  outline-offset: 3px;
+}
+
+/* Remove default button appearance */
+.nav-item:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Responsive navigation */
+@media (max-width: 768px) {
+  .sidebar nav {
+    margin-top: 20px;
+    gap: 5px;
+  }
+
+  .nav-item {
+    padding: 14px 16px;
+    font-size: 15px;
+  }
+}

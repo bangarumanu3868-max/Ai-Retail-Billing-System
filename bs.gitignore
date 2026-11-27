@@ -1,0 +1,18 @@
+
+# Python
+__pycache__/
+*.pyc
+venv/
+mlenv/
+.env
+
+# Database
+*.db
+billing.db
+
+# React
+node_modules/
+frontend/dist/
+
+# Editor
+.vscode/
